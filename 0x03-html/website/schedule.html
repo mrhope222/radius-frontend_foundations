@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Entoto Community Library — Schedule</title>
+</head>
+<body>
+  <header>
+    <h1>Entoto Community Library</h1>
+    <p>Quiet study rooms, shared books, and weekend learning for everyone in Addis Ababa.</p>
+    <nav aria-label="Primary Navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="schedule.html" aria-current="page">Schedule</a></li>
+        <li><a href="register.html">Register</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <h2>Weekly Hours &amp; Community Programs</h2>
+    <section aria-labelledby="timetable-heading">
+      <h3 id="timetable-heading">Weekly Opening &amp; Activity Timetable</h3>
+      <table>
+        <caption>Entoto Community Library Weekly Schedule (Addis Ababa Time)</caption>
+        <thead>
+          <tr>
+            <th scope="col">Day</th>
+            <th scope="col">Hours</th>
+            <th scope="col">Featured Program</th>
+            <th scope="col">Room</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Monday</th><td>08:00 – 20:00</td><td>Silent Exam Study</td><td>Silent Study Hall</td></tr>
+          <tr><th scope="row">Tuesday</th><td>08:00 – 20:00</td><td>Mathematics &amp; Science Peer Tutoring</td><td>Group Room A</td></tr>
+          <tr><th scope="row">Wednesday</th><td>08:00 – 20:00</td><td>Local Literature Book Circle</td><td>Main Reading Room</td></tr>
+          <tr><th scope="row">Thursday</th><td>08:00 – 20:00</td><td>Digital Literacy &amp; Web Basics</td><td>Group Room B</td></tr>
+          <tr><th scope="row">Friday</th><td>08:00 – 19:00</td><td>Open Study &amp; Book Return</td><td>All Zones</td></tr>
+          <tr><th scope="row">Saturday</th><td>09:00 – 17:00</td><td>Children's Storytelling &amp; Poetry</td><td>Youth Corner</td></tr>
+          <tr><th scope="row">Sunday</th><td>10:00 – 16:00</td><td>Quiet Weekend Reading</td><td>Silent Study Hall</td></tr>
+        </tbody>
+        <tfoot>
+          <tr><td colspan="4">Closed on public holidays.</td></tr>
+        </tfoot>
+      </table>
+    </section>
+    <section aria-labelledby="media-heading">
+      <h3 id="media-heading">Audio Walk &amp; Orientation Preview</h3>
+      <figure>
+        <figcaption>Ambient reading room soundscape:</figcaption>
+        <audio controls preload="metadata">
+          <source src="media/ambient-walk.ogg" type="audio/ogg">
+          Your browser does not support the audio element.
+        </audio>
+      </figure>
+      <figure>
+        <figcaption>Library orientation clip:</figcaption>
+        <video controls width="560" height="315" preload="metadata" poster="images/reading-room.jpg">
+          <source src="media/intro-clip.webm" type="video/webm">
+          <track kind="captions" src="media/captions.vtt" srclang="en" label="English captions" default>
+          Your browser does not support the video tag.
+        </video>
+      </figure>
+    </section>
+    <section aria-labelledby="quote-heading">
+      <h3 id="quote-heading">Reader Quote &amp; Shelf Code</h3>
+      <blockquote>
+        <p>"A community library is the quiet engine where curiosity turns into lifelong confidence."</p>
+        <footer>— <cite>Dr. Aster Bekele, Entoto Reading Initiative</cite></footer>
+      </blockquote>
+      <pre><code>SHELF-ET-04 | SUBJECT: COMPUTER-SCIENCE | STATUS: AVAILABLE</code></pre>
+    </section>
+    <section aria-labelledby="map-heading">
+      <h3 id="map-heading">Location Map</h3>
+      <iframe
+        title="Map showing Entoto area in Addis Ababa"
+        src="https://www.openstreetmap.org/export/embed.html?bbox=38.7450%2C9.0550%2C38.7750%2C9.0850&amp;layer=mapnik"
+        width="600"
+        height="350"
+        loading="lazy">
+      </iframe>
+    </section>
+  </main>
+  <footer><p>&copy; 2026 Entoto Community Library. All rights reserved.</p></footer>
+</body>
+</html>

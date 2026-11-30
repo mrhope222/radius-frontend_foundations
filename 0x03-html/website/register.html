@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Entoto Community Library — Register</title>
+</head>
+<body>
+  <header>
+    <h1>Entoto Community Library</h1>
+    <p>Quiet study rooms, shared books, and weekend learning for everyone in Addis Ababa.</p>
+    <nav aria-label="Primary Navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="schedule.html">Schedule</a></li>
+        <li><a href="register.html" aria-current="page">Register</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <h2>Membership Registration &amp; Catalogue Search</h2>
+    <section aria-labelledby="search-heading">
+      <h3 id="search-heading">Quick Book Catalogue Search</h3>
+      <form action="register.html" method="get">
+        <label for="book-query">Search by book title or author:</label>
+        <input type="search" id="book-query" name="q" placeholder="e.g., Fikir Eske Mekabir" required minlength="2">
+        <button type="submit">Search Catalogue</button>
+      </form>
+    </section>
+    <section aria-labelledby="membership-heading">
+      <h3 id="membership-heading">Apply for a Free Library Card</h3>
+      <form action="register.html" method="post">
+        <fieldset>
+          <legend>Personal Information</legend>
+          <p><label for="full-name">Full Name:</label><br><input type="text" id="full-name" name="full_name" required minlength="3" maxlength="80" autocomplete="name"></p>
+          <p><label for="email">Email Address:</label><br><input type="email" id="email" name="email" required autocomplete="email"></p>
+          <p><label for="phone">Phone Number (10 digits, e.g., 0911223344):</label><br><input type="tel" id="phone" name="phone" required pattern="0[0-9]{9}" title="Enter a 10-digit Ethiopian phone number starting with 0" autocomplete="tel"></p>
+          <p><label for="age">Age (minimum 12):</label><br><input type="number" id="age" name="age" required min="12" max="110"></p>
+          <p><label for="start-date">Preferred Orientation Date:</label><br><input type="date" id="start-date" name="start_date" required min="2026-12-01"></p>
+        </fieldset>
+        <fieldset>
+          <legend>Membership Preferences</legend>
+          <p><label for="study-zone">Primary Study Zone:</label><br><select id="study-zone" name="study_zone" required><option value="">-- Choose a study zone --</option><option value="silent">Silent Study Hall</option><option value="group">Collaborative Group Room</option><option value="youth">Children &amp; Youth Corner</option></select></p>
+          <p>Membership Tier:<br><input type="radio" id="tier-student" name="tier" value="student" required> <label for="tier-student">Student Reader</label><br><input type="radio" id="tier-community" name="tier" value="community"> <label for="tier-community">General Community Member</label></p>
+          <p>Reading Interests:<br><input type="checkbox" id="int-tech" name="interests" value="technology"> <label for="int-tech">Science &amp; Technology</label><br><input type="checkbox" id="int-lit" name="interests" value="literature"> <label for="int-lit">Ethiopian &amp; World Literature</label></p>
+          <p><label for="notes">Reading Goals or Notes (optional):</label><br><textarea id="notes" name="notes" rows="4" cols="45" maxlength="400"></textarea></p>
+          <p><input type="checkbox" id="rules-agree" name="rules_agree" required> <label for="rules-agree">I agree to follow library rules.</label></p>
+        </fieldset>
+        <p><button type="submit">Submit Membership Application</button> <button type="reset">Clear Form</button></p>
+      </form>
+    </section>
+  </main>
+  <footer><p>&copy; 2026 Entoto Community Library. All rights reserved.</p></footer>
+</body>
+</html>
