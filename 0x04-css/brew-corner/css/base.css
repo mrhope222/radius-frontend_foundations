@@ -2,45 +2,48 @@
   box-sizing: border-box;
 }
 
-/* Type selector */
 body {
   margin: 0;
-  padding: 20px;
-  font-family: Arial, sans-serif;
-  color: #2b2118;
-  background-color: #faf6f1;
+  padding: var(--space-md);
+  font-family: "Poppins", Arial, sans-serif;
+  font-weight: 400;
+  line-height: 1.6;
+  color: var(--color-text);
+  background-color: var(--color-bg);
 }
 
-.nav-link {
+.nav__link {
   display: inline-block;
-  padding: 10px 16px;
-  margin-right: 8px;
-  color: #4a2c18;
+  padding: var(--space-sm) var(--space-md);
+  margin-right: var(--space-sm);
+  color: var(--color-primary);
   text-decoration: none;
-  border: 1px solid #c8b6a6;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  border: 1px solid var(--color-accent);
 }
 
-/* ID selector */
-#welcome {
-  margin-top: 24px;
-  margin-bottom: 20px;
-  color: #3b2314;
+.header__title {
+  margin-top: var(--space-md);
+  margin-bottom: var(--space-md);
+  text-align: center;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 0.03em;
+  color: var(--color-primary);
 }
 
-/* Rule 1 coloring p (lower specificity) */
 p {
   color: gray;
 }
 
-/* Class selector + Box model */
-.menu-card {
-  padding: 16px;
-  border: 2px solid #8d6e63;
-  margin-bottom: 16px;
+.card {
+  padding: var(--space-md);
+  border: 2px solid var(--color-accent);
+  margin-bottom: var(--space-md);
   background-color: #ffffff;
 }
 
-/* Descendant selector + Rule 2 coloring p (higher specificity) */
-.menu-card p {
-  color: #3e2723;
+.card p {
+  color: var(--color-text);
 }
