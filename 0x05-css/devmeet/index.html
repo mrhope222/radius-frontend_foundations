@@ -4,7 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>DevMeet 2026 | Developer Conference</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
   <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
 </head>
 <body>
   <div class="page">
@@ -17,6 +22,10 @@
     </header>
 
     <main class="page__main">
+      <section class="hero">
+        <h1 class="hero__title">DevMeet 2026: Modern Frontend Engineering</h1>
+      </section>
+
       <section id="about">
         <h2>About DevMeet</h2>
         <p>DevMeet brings together frontend engineers, designers, and web builders for a full day of practical workshops and talks.</p>
@@ -25,18 +34,22 @@
       <section id="speakers">
         <h2>Featured Speakers</h2>
         <article class="card">
+          <div class="card__avatar" aria-hidden="true"></div>
           <h3 class="card__title">Ada Lovelace</h3>
           <p>Lead Systems Architect discussing semantic web standards and resilient frontend architecture.</p>
         </article>
         <article class="card">
+          <div class="card__avatar" aria-hidden="true"></div>
           <h3 class="card__title">Grace Hopper</h3>
           <p>Principal Engineer exploring compiler optimizations and modern browser rendering pipelines.</p>
         </article>
         <article class="card">
+          <div class="card__avatar" aria-hidden="true"></div>
           <h3 class="card__title">Linus Torvalds</h3>
           <p>Open Source Maintainer sharing best practices for collaborative Git workflows and code review.</p>
         </article>
         <article class="card">
+          <div class="card__avatar" aria-hidden="true"></div>
           <h3 class="card__title">Margaret Hamilton</h3>
           <p>Software Engineering Director on fault-tolerant UI systems and accessible design.</p>
         </article>
@@ -44,38 +57,40 @@
 
       <section id="schedule">
         <h2>Event Schedule</h2>
-        <table class="schedule">
-          <caption>DevMeet 2026 Main Stage Sessions</caption>
-          <thead>
-            <tr>
-              <th scope="col">Time</th>
-              <th scope="col">Session</th>
-              <th scope="col">Speaker</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>09:00 AM</td>
-              <td>Opening Keynote: The Future of HTML &amp; CSS</td>
-              <td>Ada Lovelace</td>
-            </tr>
-            <tr>
-              <td>10:30 AM</td>
-              <td>Modern CSS Grid &amp; Layout Patterns</td>
-              <td>Grace Hopper</td>
-            </tr>
-            <tr>
-              <td>01:00 PM</td>
-              <td>Git Mastery for Engineering Teams</td>
-              <td>Linus Torvalds</td>
-            </tr>
-            <tr>
-              <td>03:00 PM</td>
-              <td>Building Zero-Bug Interfaces</td>
-              <td>Margaret Hamilton</td>
-            </tr>
-          </tbody>
-        </table>
+        <div class="schedule-wrap">
+          <table class="schedule">
+            <caption>DevMeet 2026 Main Stage Sessions</caption>
+            <thead>
+              <tr>
+                <th scope="col">Time</th>
+                <th scope="col">Session</th>
+                <th scope="col">Speaker</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>09:00 AM</td>
+                <td>Opening Keynote: The Future of HTML &amp; CSS</td>
+                <td>Ada Lovelace</td>
+              </tr>
+              <tr>
+                <td>10:30 AM</td>
+                <td>Modern CSS Grid &amp; Layout Patterns</td>
+                <td>Grace Hopper</td>
+              </tr>
+              <tr>
+                <td>01:00 PM</td>
+                <td>Git Mastery for Engineering Teams</td>
+                <td>Linus Torvalds</td>
+              </tr>
+              <tr>
+                <td>03:00 PM</td>
+                <td>Building Zero-Bug Interfaces</td>
+                <td>Margaret Hamilton</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
       </section>
     </main>
 

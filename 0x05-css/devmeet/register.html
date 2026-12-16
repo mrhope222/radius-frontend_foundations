@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register | DevMeet 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+  <div class="page">
+    <header class="page__header">
+      <nav class="nav" aria-label="Main Navigation">
+        <a href="index.html" class="nav__link">DevMeet</a>
+        <a href="index.html#schedule" class="nav__link">Schedule</a>
+        <a href="register.html" class="nav__link">Register</a>
+      </nav>
+    </header>
+
+    <main class="page__main">
+      <section id="register">
+        <h1>Reserve Your Seat</h1>
+        <form class="form" action="#" method="post">
+          <label for="full-name">Full Name</label>
+          <input type="text" id="full-name" name="full-name" required>
+
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" required>
+
+          <label for="ticket">Ticket Type</label>
+          <select id="ticket" name="ticket">
+            <option value="standard">Standard Pass ($49)</option>
+            <option value="student">Student Pass ($19)</option>
+            <option value="vip">VIP Workshop Pass ($99)</option>
+          </select>
+
+          <button type="submit" class="button">Register</button>
+        </form>
+      </section>
+    </main>
+
+    <aside class="page__sidebar">
+      <h2>Need Help?</h2>
+      <p>Student discounts require a valid university email address at check-in.</p>
+    </aside>
+
+    <footer class="page__footer">
+      <p>&copy; 2026 DevMeet Conference. All rights reserved.</p>
+    </footer>
+  </div>
+</body>
+</html>
