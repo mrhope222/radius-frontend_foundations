@@ -1,3 +1,20 @@
+.skip-link {
+  position: absolute;
+  top: -40px;
+  left: var(--space-md);
+  background-color: var(--color-accent);
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-md);
+  text-decoration: none;
+  font-weight: 700;
+  z-index: 100;
+}
+
+.skip-link:focus {
+  top: var(--space-sm);
+}
+
 .page__header {
   background-color: var(--color-primary);
   padding: var(--space-md) var(--space-lg);
@@ -11,6 +28,20 @@
   font-weight: 700;
   letter-spacing: 0.05em;
   padding: 0.4em 0.75em;
+}
+
+.nav__link,
+.card,
+.button {
+  transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.nav__link:hover,
+.nav__link:focus-visible {
+  background-color: rgba(255, 255, 255, 0.16);
+  border-radius: var(--radius-md);
+  outline: 2px solid white;
+  outline-offset: 2px;
 }
 
 .hero {
@@ -36,6 +67,11 @@
   background-color: white;
   border-radius: var(--radius-md);
   box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08);
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.14);
 }
 
 .card__title {
@@ -89,7 +125,48 @@
   cursor: pointer;
 }
 
+.button:hover,
+.button:focus-visible {
+  background-color: hsl(24, 95%, 45%);
+  transform: translateY(-2px);
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+.form input:focus-visible,
+.form select:focus-visible {
+  outline: 2px solid var(--color-primary);
+  border-color: var(--color-primary);
+}
+
 .page__sidebar,
 .page__footer {
   padding: var(--space-md);
+}
+
+@media (max-width: 600px) {
+  .hero {
+    height: auto;
+    min-height: 180px;
+    padding: var(--space-md);
+  }
+
+  .hero__title {
+    font-size: 1.35rem;
+  }
+
+  .schedule th,
+  .schedule td {
+    padding: 0.4rem 0.5rem;
+    font-size: 0.875rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+  }
 }
