@@ -1,0 +1,23 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: sans-serif;
+  line-height: 1.5;
+}
+
+#about {
+  padding: 1rem;
+}
+
+.card {
+  padding: 1rem;
+  border: 1px solid #cccccc;
+  margin-bottom: 1rem;
+}
+
+.card p {
+  margin: 0.5rem 0 0;
+}
