@@ -9,6 +9,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/tokens.css">
   <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
   <link rel="stylesheet" href="css/components.css">
 </head>
 <body>
@@ -33,26 +34,28 @@
 
       <section id="speakers">
         <h2>Featured Speakers</h2>
-        <article class="card">
-          <div class="card__avatar" aria-hidden="true"></div>
-          <h3 class="card__title">Ada Lovelace</h3>
-          <p>Lead Systems Architect discussing semantic web standards and resilient frontend architecture.</p>
-        </article>
-        <article class="card">
-          <div class="card__avatar" aria-hidden="true"></div>
-          <h3 class="card__title">Grace Hopper</h3>
-          <p>Principal Engineer exploring compiler optimizations and modern browser rendering pipelines.</p>
-        </article>
-        <article class="card">
-          <div class="card__avatar" aria-hidden="true"></div>
-          <h3 class="card__title">Linus Torvalds</h3>
-          <p>Open Source Maintainer sharing best practices for collaborative Git workflows and code review.</p>
-        </article>
-        <article class="card">
-          <div class="card__avatar" aria-hidden="true"></div>
-          <h3 class="card__title">Margaret Hamilton</h3>
-          <p>Software Engineering Director on fault-tolerant UI systems and accessible design.</p>
-        </article>
+        <div class="speakers__grid">
+          <article class="card">
+            <div class="card__avatar" aria-hidden="true"></div>
+            <h3 class="card__title">Ada Lovelace</h3>
+            <p>Lead Systems Architect discussing semantic web standards and resilient frontend architecture.</p>
+          </article>
+          <article class="card">
+            <div class="card__avatar" aria-hidden="true"></div>
+            <h3 class="card__title">Grace Hopper</h3>
+            <p>Principal Engineer exploring compiler optimizations and modern browser rendering pipelines.</p>
+          </article>
+          <article class="card">
+            <div class="card__avatar" aria-hidden="true"></div>
+            <h3 class="card__title">Linus Torvalds</h3>
+            <p>Open Source Maintainer sharing best practices for collaborative Git workflows and code review.</p>
+          </article>
+          <article class="card">
+            <div class="card__avatar" aria-hidden="true"></div>
+            <h3 class="card__title">Margaret Hamilton</h3>
+            <p>Software Engineering Director on fault-tolerant UI systems and accessible design.</p>
+          </article>
+        </div>
       </section>
 
       <section id="schedule">
@@ -99,9 +102,7 @@
       <p><strong>Tech Hub Auditorium</strong></p>
       <p>120 Innovation Way, Hall B</p>
       <p>Doors open at 8:30 AM.</p>
-    </aside>
-
-    <footer class="page__footer">
+    </aside><footer class="page__footer">
       <p>&copy; 2026 DevMeet Conference. All rights reserved.</p>
     </footer>
   </div>
